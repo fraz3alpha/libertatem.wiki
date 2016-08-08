@@ -3,18 +3,24 @@
 ## Things to Order
 - [x] Motor driver boards from CPC
 - [x] 10" Wheels from eBay
+- [x] Pair of wheelchair motors from eBay
+- [x] Selection of thick wire (8/10/12 AWG) from eBay
 
 ## Things to take delivery of
-- [ ] Motor driver boards from CPC
+- [x] Motor driver boards from CPC
 - [ ] 10" Wheels from eBay
+- [ ] Pair of wheelchair motors from eBay
+- [ ] Selection of thick wire (8/10/12 AWG) from eBay
 
 ## Things to work out what I need
 - [ ] Batteries + Charger (Battery size dependent on motor specs)
 - [ ] Radio Gear (2.4GHz?)
 - [ ] Appropriate cable sizing
+- [ ] Battery and power connectors
 
 ## Things to test
-- [ ] Current of motor
+- [ ] Current of big motor
+- [ ] Ability of Infineon chips to work in parallel
 
 ## Things to mull over
 - [ ] Drivetrain (Chain, Sprockets & Shafts)
