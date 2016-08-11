@@ -5,18 +5,21 @@
 - [x] 10" Wheels from eBay
 - [x] Pair of wheelchair motors from eBay
 - [x] Selection of thick wire (8/10/12 AWG) from eBay
+- [x] Selection of red/black heatshrink
 
 ## Things to take delivery of
-- [x] Motor driver boards from CPC
+- [x] **20160805** Motor driver boards from CPC
 - [ ] 10" Wheels from eBay
 - [ ] Pair of wheelchair motors from eBay
-- [ ] Selection of thick wire (8/10/12 AWG) from eBay
+- [x] **20160810** Selection of thick wire (8/10/12 AWG) from eBay
+- [ ] Selection of red/black heatshrink
 
 ## Things to work out what I need
 - [ ] Batteries + Charger (Battery size dependent on motor specs)
 - [ ] Radio Gear (2.4GHz?)
 - [ ] Appropriate cable sizing
 - [ ] Battery and power connectors
+- [ ] Current sensing circuitry (for test and deployment)
 
 ## Things to test
 - [ ] Current of big motor
