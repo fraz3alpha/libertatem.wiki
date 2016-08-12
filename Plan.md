@@ -9,7 +9,7 @@
 
 ## Things to take delivery of
 - [x] **20160805** Motor driver boards from CPC
-- [ ] 10" Wheels from eBay
+- [x] **20160812** 10" Wheels from eBay
 - [ ] Pair of wheelchair motors from eBay
 - [x] **20160810** Selection of thick wire (8/10/12 AWG) from eBay
 - [ ] Selection of red/black heatshrink
@@ -29,6 +29,7 @@
 - [ ] Drivetrain (Chain, Sprockets & Shafts)
 - [ ] Telemetry
 - [ ] Appropriate linear actuator for lifter
+- [ ] Where could I get materials cut, if required
 
 ## Things I already have
 - 2x 24v Electric motors of unknown specification (E675, quoted on the internet as having 20A inrush current, and having been successfully used with a 25A motor driver - although possibly being current limited)
