@@ -12,3 +12,6 @@
 
 ## Batteries
 [Turnigy 6S 5000mAH 60C](http://www.hobbyking.com/hobbyking/store/__38515__Turnigy_Heavy_Duty_Series_5000mAh_6S_60C_Lipo_Pack.html)
+
+## Custom CNC Machining
+[plazcutz on eBay](http://www.ebay.co.uk/itm/5mm-thick-MILD-STEEL-plate-sheet-profile-custom-cutting-available-FREE-POSTAGE-/281858897456?var=580836903491&hash=item41a0197630:m:mby2f3MonsP6prQYYjwc3Pg)
