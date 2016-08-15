@@ -22,3 +22,10 @@ Logging all data to an SD card will allow operation parameters to be debugged at
 
 ## Video?
 Whilst not technically a metric, we may have the opportunity to record live video if we are using a Raspberry Pi or similar with its camera adapter or via USB
+
+# Specifics
+### LiPo Battery sensor
+* Voltage divider to bring 1-6s battery pack 22.2v nominal (18-25.2v) into the 0-5v range. 
+* 5mV resolution via 6x divisor, therefore 2 units per 2nd decimal place reading
+* [FrSky FLVSS](http://www.frsky-rc.com/download/view.php?sort=&down=130&file=Manual-FLVSS) sensor has equivalent specs.
+* Can use small Atmel chip, needs 6 ADC inputs (328 is suitable for prototyping), or 1 + multiplexer.
