@@ -6,6 +6,8 @@
 - [x] Pair of wheelchair motors from eBay
 - [x] Selection of thick wire (8/10/12 AWG) from eBay
 - [x] Selection of red/black heatshrink
+- [x] Small ring crimp connectors
+- [x] 36v 800w Scooter Motor for evaluation
 
 ## Things to take delivery of
 - [x] **20160805** Motor driver boards from CPC
@@ -13,6 +15,8 @@
 - [x] **20160814** Pair of wheelchair motors from eBay
 - [x] **20160810** Selection of thick wire (8/10/12 AWG) from eBay
 - [x] **20160813** Selection of red/black heatshrink
+- [x] **20160815** Small ring crimp connectors
+- [ ] 36v 800w Scooter Motor for evaluation
 
 ## Things to work out what I need
 - [ ] Batteries + Charger (Battery size dependent on motor specs)
@@ -31,6 +35,9 @@
 - [ ] Appropriate linear actuator for lifter
 - [ ] Where could I get materials cut, if required
 - [ ] New motors? MY1020, ZY1020?
+
+## Things to make
+- [x] Test cable to wire up two LiPos to the input of a speed controller
 
 ## Things I already have
 - 2x 24v Electric motors of unknown specification (E675, quoted on the internet as having 20A inrush current, and having been successfully used with a 25A motor driver - although possibly being current limited)
