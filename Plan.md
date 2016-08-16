@@ -8,6 +8,7 @@
 - [x] Selection of red/black heatshrink
 - [x] Small ring crimp connectors
 - [x] 36v 800w Scooter Motor for evaluation
+- [x] 2x 5s 5000mAh batteries + connectors
 
 ## Things to take delivery of
 - [x] **20160805** Motor driver boards from CPC
@@ -17,6 +18,7 @@
 - [x] **20160813** Selection of red/black heatshrink
 - [x] **20160815** Small ring crimp connectors
 - [ ] 36v 800w Scooter Motor for evaluation
+- [ ] 2x 5s 5000mAh batteries + connectors
 
 ## Things to work out what I need
 - [ ] Batteries + Charger (Battery size dependent on motor specs)
