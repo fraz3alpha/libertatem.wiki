@@ -9,6 +9,10 @@
 - [x] Small ring crimp connectors
 - [x] 36v 800w Scooter Motor for evaluation
 - [x] 2x 5s 5000mAh batteries + connectors
+- [x] 8 AWG Red wire from eBay
+- [x] 25H Chain x2 from eBay
+- [x] 25H 68T Sprocket x2 from eBay
+- [x] 10mm2 ring crimp connectors from eBay
 
 ## Things to take delivery of
 - [x] **20160805** Motor driver boards from CPC
@@ -17,8 +21,12 @@
 - [x] **20160810** Selection of thick wire (8/10/12 AWG) from eBay
 - [x] **20160813** Selection of red/black heatshrink
 - [x] **20160815** Small ring crimp connectors
-- [ ] 36v 800w Scooter Motor for evaluation
-- [ ] 2x 5s 5000mAh batteries + connectors
+- [x] **20160818** 36v 800w Scooter Motor for evaluation
+- [x] **20160818** 2x 5s 5000mAh batteries + connectors
+- [ ] 8 AWG Red wire from eBay
+- [ ] 25H Chain x2 from eBay
+- [ ] 25H 68T Sprocket x2 from eBay
+- [ ] 10mm2 ring crimp connectors from eBay
 
 ## Things to work out what I need
 - [ ] Batteries + Charger (Battery size dependent on motor specs)
