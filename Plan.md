@@ -13,6 +13,7 @@
 - [x] 25H Chain x2 from eBay
 - [x] 25H 68T Sprocket x2 from eBay
 - [x] 10mm2 ring crimp connectors from eBay
+- [ ]  Additional 800w motor when we prove the first one is good enough
 
 ## Things to take delivery of
 - [x] **20160805** Motor driver boards from CPC
