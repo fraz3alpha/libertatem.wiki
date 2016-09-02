@@ -24,9 +24,9 @@
 - [x] **20160815** Small ring crimp connectors
 - [x] **20160818** 36v 800w Scooter Motor for evaluation
 - [x] **20160818** 2x 5s 5000mAh batteries + connectors
-- [ ] 8 AWG Red wire from eBay
-- [ ] 25H Chain x2 from eBay
-- [ ] 25H 68T Sprocket x2 from eBay
+- [x] **20160901** 8 AWG Red wire from eBay
+- [x] **20160901** 25H Chain x2 from eBay
+- [x] **20160901** 25H 68T Sprocket x2 from eBay
 - [ ] 10mm2 ring crimp connectors from eBay
 
 ## Things to work out what I need
@@ -48,7 +48,8 @@
 - [ ] New motors? MY1020, ZY1020?
 
 ## Things to make
-- [x] Test cable to wire up two LiPos to the input of a speed controller
+- [x] Test cable to wire up two LiPos to the input of the test motor driver board
+- [x] An EC5 cable to hook up the 18v/36v batteries to the test motor driver board
 
 ## Things I already have
 - 2x 24v Electric motors of unknown specification (E675, quoted on the internet as having 20A inrush current, and having been successfully used with a 25A motor driver - although possibly being current limited)
